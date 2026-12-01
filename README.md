@@ -1,13 +1,11 @@
 Krakend RSS
 ====
 
-Enable RSS encoding in the [Lura](github.com/luraproject/lura) framework
-
-**Notice: this package requires KrakenD >= 0.4**
+Enable RSS encoding in KrakenD and the [Lura Project](https://luraproject.org/). See [supported encodings](https://www.krakend.io/docs/backends/supported-encodings/).
 
 ## Documentation
 
-For more details, check the auto-generated documentation: https://godoc.org/github.com/krakend/krakend-rss
+For more details, check the Go reference: https://pkg.go.dev/github.com/krakend/krakend-rss/v3
 
 ## Using it
 
